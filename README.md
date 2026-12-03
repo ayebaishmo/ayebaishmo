@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ayebazibwe Ishmael</h1>
-<h3 align="center">Am passionate about Data sceince. As well as a  machine engineer in the making</h3>
+<h3 align="center">Am passionate about software engineering exploring the AI industry as well</h3>
 
-- 🔭 I’m currently working on [Couple of learning projects](https://ayebaishmo.github.io/Ishmael-sProfile/)
+- 🔭 
 
 - 👨‍💻 All of my projects are available.
 
-- 💬 Ask me about **AI software development Data science Machine learning and Data analysis**
+- 💬 Ask me about **AI software development, AI software**
 
 - 📫 How to reach me **ishmo255super@gmail.com**
 
